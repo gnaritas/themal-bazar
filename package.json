@@ -1,0 +1,12 @@
+{
+  "name": "themal-bazar-site",
+  "version": "1.0.0",
+  "description": "Themal Bazar — Harrisburg PA (t_fc4648cf) template-v2 static site + contact relay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
